@@ -1,58 +1,149 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Leo AI 🎮🤖
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**A game net management system, with a long-term vision of becoming a community for teenagers to learn about AI.**
 
-## About Laravel
+[فارسی](README.fa.md)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Leo AI is an open-source project built on Laravel. Today it is a complete management system for game nets (gaming cafés): devices, time-based rentals, payments and reports. Its long-term goal is to turn the game net from "a place to play" into a "digital neighborhood" for teenagers, where kids learn about AI alongside gaming, talk about it, and learn to use it consciously and safely.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+> **Project status:** the game net management part is **ready to use**. The community and AI-education features in the [roadmap](#roadmap) are **planned** and **not yet implemented**.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## Why this project matters
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 1. Teenagers already live with AI
+AI is part of teenagers' daily lives through chatbots, image filters, video recommendations and study tools. Most of them use it out of curiosity and by copying friends, without proper guidance. The biggest risk is AI illiteracy: trusting answers blindly, sharing personal information, and not knowing that a language model can be wrong.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 2. The game net is already a "third place"
+Teenagers gather in game nets naturally. Formal education often fails to attract them, but a place they chose themselves, with familiar rules and culture, is a strong setting for informal learning. Instead of bringing teenagers to education, we bring education to where they already are.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+### 3. Games are a natural entry point to AI
+Games are full of AI concepts: enemy behavior, pathfinding, level generation, game balancing. A teenager who loves games can ask "how does this work?" right there, and that question is the doorway to learning.
 
-## Agentic Development
+### 4. What the ecosystem gains
+- **Teenagers:** hands-on, low-cost learning and growing technical confidence.
+- **Game net owners:** a distinctive offering, more loyal customers, and a positive image in the neighborhood, especially among families.
+- **Families and schools:** a partner that supports a culture of responsible technology use.
+- **Developers:** a real, practical open-source project with readable, extensible code to contribute to.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+---
+
+## Current features (usable now)
+
+| Feature | Description |
+|---|---|
+| Categories and devices | Define categories such as PS5 and Xbox with hourly rates and their devices |
+| Rentals | Start and stop rentals; cost is calculated automatically per started minute |
+| Payments | Full or partial payments, with outstanding balances shown |
+| Reports | Date-range reports by category and today's income |
+| UI | Persian right-to-left page using Ajax and JSON responses |
+
+**Stack:** PHP 8.2+, Laravel, SQLite (default) or MySQL/MariaDB, plain JavaScript (no front-end dependencies).
+
+---
+
+## Roadmap
+
+> Everything in this section is planned and **not yet built**. Priorities will shift based on feedback from game nets and families.
+
+### Phase 1: A safe foundation
+- [ ] Operator and admin login with separate roles
+- [ ] Customer profiles with **minimal data** (nicknames instead of real names)
+- [ ] Parental consent for users under 18
+- [ ] Backups and data export
+
+### Phase 2: AI education in the game net
+- [ ] "Learning station": a free or discounted device or time slot for educational activities
+- [ ] Short missions (10–20 minutes), e.g. "fact-check this AI answer" or "write a better prompt"
+- [ ] Weekly workshops with volunteer mentors
+- [ ] Participation badges that reward curiosity, not unhealthy competition
+
+### Phase 3: Community
+- [ ] Event and workshop noticeboard
+- [ ] Showcase of kids' projects (with their own and their parents' permission)
+- [ ] Connections between multiple game nets for joint events
+- [ ] Mentor dashboard showing participation without tracking individuals
+
+### Phase 4: Growth
+- [ ] Open, translatable educational content pack
+- [ ] Public API for plugins
+- [ ] Setup guide for other game nets
+
+---
+
+## Design and safety principles
+
+Because the audience is teenagers, every new feature follows these principles:
+
+1. **Minimal data.** Only what is necessary is collected. No photos, addresses or private phone numbers unless truly needed.
+2. **Parental consent.** Participation under 18 happens with the family's knowledge and consent.
+3. **No public rankings with real names.** Public display uses nicknames only, and only with the user's permission.
+4. **Supervised AI.** Any AI tool offered to kids must have content filtering and human oversight.
+5. **Learning, not marketing.** Educational content must not contain hidden advertising or push purchases.
+6. **Transparency.** Kids and parents should know what data is stored and why.
+7. **Not legal advice.** This software does not replace legal or professional advice. Game nets must check their local child-protection and data-protection laws themselves.
+
+---
+
+## Installation
+
+Requirements: PHP 8.2 or later and Composer.
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone https://github.com/aminasefi94/leo-Ai.git
+cd leo-Ai
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate --seed
+php artisan serve
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Then open http://127.0.0.1:8000.
+
+On Windows, the `zip`, `pdo_sqlite` and `sqlite3` extensions must be enabled in `php.ini`.
+
+### Using MySQL/MariaDB
+Set `DB_CONNECTION=mysql`, `DB_DATABASE`, `DB_USERNAME` and `DB_PASSWORD` in `.env`, then run `php artisan migrate:fresh --seed`.
+
+---
+
+## API
+
+| Method | Path | Purpose |
+|---|---|---|
+| GET | `/api/state` | Whole screen state |
+| GET | `/api/report?from&to` | Report |
+| POST / PATCH / DELETE | `/api/categories[/{id}]` | Categories |
+| POST / DELETE | `/api/devices[/{id}]` | Devices |
+| POST | `/api/rentals` | Start a rental |
+| POST | `/api/rentals/{id}/stop` | Stop a rental |
+| POST | `/api/rentals/{id}/payments` | Record a payment |
+
+---
 
 ## Contributing
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Contributions are welcome: code, design, educational content and translations.
 
-## Code of Conduct
+1. Fork the repository.
+2. Create a branch: `git checkout -b feature/my-idea`
+3. Commit and push your changes.
+4. Open a Pull Request describing what you changed and why.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Open an Issue for ideas and suggestions. If you are a mentor, teacher or game net owner, your experience is especially valuable for setting priorities.
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Contact
+
+For questions, partnerships or feedback, email **[aminasefi94@gmail.com](mailto:aminasefi94@gmail.com)** or open an Issue on this repository.
+
+## Acknowledgements
+
+The original idea for a game net management system was inspired by [GameNetSystemPHP](https://github.com/BaseMax/GameNetSystemPHP) by Max Base. Leo AI is a fresh implementation built with Laravel.
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Released under the **GPL-3.0** license.
